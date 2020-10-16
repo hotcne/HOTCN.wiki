@@ -14,4 +14,4 @@ HOTCN最新地址三点击此处 https://new09.com/
 
 HOTCN提醒您请注意，永久地址一定要加https
 
-HOTCN邮箱找回：如果以上地址均不可用，索取最新地址，请发邮件到hotcne@gmail.com
+HOTCN邮箱找回：如果以上地址均不可用，索取最新地址，请发邮件到hotcn@mail.com
