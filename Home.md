@@ -10,7 +10,7 @@ HOTCN最新地址一点击此处 http://52hotcn.com/
 
 HOTCN最新地址二点击此处 http://hotcnbbs.com/
 
-HOTCN最新地址三点击此处 http://hot112.com/
+HOTCN最新地址三点击此处 http://hot122.com/
 
 HOTCN最新地址四点击此处 http://hb228.com/
 
